@@ -26,11 +26,23 @@ You can even use @Autowired on private properties, as shown below. (This is a ve
 
 When you use @Autowired on setter methods, Spring tries to perform the by Type autowiring on the method. You are instructing Spring that it should initiate this property using setter method where you can add your custom code, like initializing any other property with this property.
 
-public class Customer {
-private Person person; @Autowired
-public void setPerson (Person person) { this.person=person; } } 1 2 3 4 5 6 7 public class Customer {
-private Person person; @Autowired
-public void setPerson (Person person) { this.person=person; } } Consider a scenario where you need instance of class A, but you do not store A in the field of the class. You just use A to obtain instance of B, and you are storing B in this field. In this case setter method autowiring will better suite you. You will not have class level unused fields.
+`public class Customer {`
+
+`private Person person; `
+`@Autowired`
+`public void setPerson (Person person) `
+`{ this.person=person; } `
+`}`
+
+ `public class Customer {`
+`private Person person;`
+ `@Autowired`
+`public void setPerson (Person person) { `
+`this.person=person; } `
+`}`
+
+
+ Consider a scenario where you need instance of class A, but you do not store A in the field of the class. You just use A to obtain instance of B, and you are storing B in this field. In this case setter method autowiring will better suite you. You will not have class level unused fields.
 
 When you use @Autowired on a constructor, constructor injection happens at the time of object creation. It indicates the constructor to autowire when used as a bean. One thing to note here is that only one constructor of any bean class can carry the @Autowired annotation.
 
