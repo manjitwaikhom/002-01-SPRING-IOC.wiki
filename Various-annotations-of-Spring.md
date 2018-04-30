@@ -13,12 +13,16 @@ You can even use @Autowired on private properties, as shown below. (This is a ve
 `public class Customer { `
 
 `@Autowired`<br/>
-`private Person person;`<br/>
-`private int type; \\
+`private Person person;`
+`private int type; 
+
 } `
  `public class Customer { `
+
 `@Autowired`
+
 `private Person person;`
+
 `private int type; 
 } `
 
