@@ -50,7 +50,23 @@ When you use @Autowired on setter methods, Spring tries to perform the by Type a
 
 When you use @Autowired on a constructor, constructor injection happens at the time of object creation. It indicates the constructor to autowire when used as a bean. One thing to note here is that only one constructor of any bean class can carry the @Autowired annotation.
 
-@Component public class Customer { private Person person; @Autowired public Customer (Person person) { this.person=person; } } 1 2 3 4 5 6 7 8 @Component public class Customer { private Person person; @Autowired public Customer (Person person) { this.person=person; } } NOTE: As of Spring 4.3, @Autowired became optional on classes with a single constructor. In the above example, Spring would still inject an instance of the Person class if you omitted the @Autowired annotation.
+`@Component`
+ `public class Customer {`
+ `private Person person;`
+ `@Autowired`
+ `public Customer (Person person) { `
+`this.person=person;`
+ `}`
+ `}`
+ `@Component `
+`public class Customer {`
+ `private Person person;`
+ `@Autowired`
+ `public Customer (Person person) { `
+`this.person=person;`
+ `} `
+`} `
+NOTE: As of Spring 4.3, @Autowired became optional on classes with a single constructor. In the above example, Spring would still inject an instance of the Person class if you omitted the @Autowired annotation.
 
 @Qualifier This annotation is used along with @Autowired annotation. When you need more control of the dependency injection process, @Qualifier can be used. @Qualifier can be specified on individual constructor arguments or method parameters. This annotation is used to avoid confusion which occurs when you create more than one bean of the same type and want to wire only one of them with a property.
 
