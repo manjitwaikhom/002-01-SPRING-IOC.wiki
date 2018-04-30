@@ -1,16 +1,30 @@
-List Of Annotations: Core Spring Framework Annotations @Required This annotation is applied on bean setter methods. Consider a scenario where you need to enforce a required property. The @Required annotation indicates that the affected bean must be populated at configuration time with the required property. Otherwise an exception of type BeanInitializationException is thrown.
+List Of Annotations:
 
+**@Required**
+ Core Spring Framework Annotations **@Required** This annotation is applied on bean setter methods. Consider a scenario where you need to enforce a required property. The @Required annotation indicates that the affected bean must be populated at configuration time with the required property. Otherwise an exception of type _BeanInitializationException_ is thrown.
+
+**@Autowired**
 @Autowired This annotation is applied on fields, setter methods, and constructors. The @Autowired annotation injects object dependency implicitly.
 
 When you use @Autowired on fields and pass the values for the fields using the property name, Spring will automatically assign the fields with the passed values.
 
 You can even use @Autowired on private properties, as shown below. (This is a very poor practice though!)
 
-public class Customer { @Autowired
-private Person person;
-private int type; } 1 2 3 4 5 public class Customer { @Autowired
-private Person person;
-private int type; } When you use @Autowired on setter methods, Spring tries to perform the by Type autowiring on the method. You are instructing Spring that it should initiate this property using setter method where you can add your custom code, like initializing any other property with this property.
+`public class Customer { `
+
+`@Autowired`
+`private Person person;`
+`private int type; 
+} `
+ `public class Customer { `
+`@Autowired`
+`private Person person;`
+`private int type; 
+} `
+
+
+
+When you use @Autowired on setter methods, Spring tries to perform the by Type autowiring on the method. You are instructing Spring that it should initiate this property using setter method where you can add your custom code, like initializing any other property with this property.
 
 public class Customer {
 private Person person; @Autowired
