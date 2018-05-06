@@ -1,3 +1,5 @@
 Skipped Topics:-
-1. Externalizing bean properties
-1. Accesing Message Bundles
+*  Externalizing bean properties
+*  Accesing Message Bundles
+* Publishing Applicatipn events
+* Property editors
