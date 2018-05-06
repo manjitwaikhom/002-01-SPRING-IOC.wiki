@@ -1,3 +1,3 @@
 Missing Topics:-
-Externalizing bean properties
-Accesing Message Bundles
+1. Externalizing bean properties
+1. Accesing Message Bundles
