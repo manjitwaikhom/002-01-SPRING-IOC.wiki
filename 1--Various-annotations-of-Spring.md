@@ -1,6 +1,6 @@
 List Of Annotations:
 
-**`@Required`** <br/>
+**@Required** <br/>
  Core Spring Framework Annotations **@Required** This annotation is **__applied on bean setter methods.__** Consider a scenario where you need to enforce a required property. The @Required annotation indicates that the **affected bean must be populated at configuration time** with the required property. Otherwise an exception of type **_BeanInitializationException_ is thrown.**
 
 **@Autowired** <br/>
